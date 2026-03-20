@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: proeis-painel
+    runtime: docker
+    plan: starter
+    autoDeploy: true
