@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <h1>PROEIS Online</h1>
+      <p class="subtitle">Painel web para disparar a automação no servidor.</p>
+
+      <form id="jobForm">
+        <label>Convênio</label>
+        <input type="text" name="convenio" value="SEGURANÇA PRESENTE" required>
+
+        <label>CPA</label>
+        <input type="text" name="cpa" value="8º BPM - 6º CPA" required>
+
+        <label>Evento</label>
+        <input type="text" name="evento" value="CAMPOS PRESENTE POG" required>
+
+        <label>Horário do evento</label>
+        <input type="text" name="horario_evento" value="08:00:00" required>
+
+        <label>Horário de disparo</label>
+        <input type="text" name="horario_disparo" placeholder="Ex.: 06:29:58">
+
+        <label>Data 1</label>
+        <input type="text" name="data1" placeholder="Ex.: EXTENSAO CAMPOS PRESENTE POG">
+
+        <label>Data 2</label>
+        <input type="text" name="data2">
+
+        <label>Data 3</label>
+        <input type="text" name="data3">
+
+        <label>Data 4</label>
+        <input type="text" name="data4">
+
+        <button type="submit">INICIAR JOB</button>
+      </form>
+    </div>
+
+    <div class="right">
+      <div class="panel">
+        <h2>Jobs</h2>
+        <div id="jobs"></div>
+      </div>
+
+      <div class="panel">
+        <h2>Logs</h2>
+        <pre id="logs">Selecione um job para ver os logs.</pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
